@@ -1,0 +1,119 @@
+:root {
+    color-scheme: light;
+
+    --main-background-color: rgb(30, 30, 30);
+
+    --large-text-color: skyblue;
+
+    --large-text-font: sans-serif;
+
+    --regular-text-color: white;
+
+    --regular-text-font: sans-serif;
+
+    --label-text-color: white;
+
+    --details-text-color: rgb(191, 237, 255);
+
+    --details-text-font: sans-serif;
+
+    --link-text-color: antiquewhite;
+
+    --link-text-font: sans-serif;
+
+    --button-color: skyblue;
+
+    --button-font-color: rgb(30, 30, 30);
+
+    --button-font: sans-serif;
+
+    --accent-color: aliceblue;
+}
+
+body{
+    background-color: var(--main-background-color);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 1)), url("images/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+h1{
+    color: var(--large-text-color);
+    font-family: var(--large-text-font);
+    text-decoration: var(--accent-color) underline;
+    font-size: 2.5em;
+    transition: ease 1s;
+}
+
+h1:hover{
+    transform: translateY(-3px);
+    text-shadow: 2px 2px 60px var(--accent-color);
+}
+
+h2{
+    color: var(--regular-text-color);
+    font-family: var(--regular-text-font);
+    font-size: 2em;
+}
+
+p{
+    color: var(--regular-text-color);
+    font-family: var(--regular-text-font);
+    font-size: 1.5em;
+}
+
+ul {
+    list-style-type: square;
+    color: var(--regular-text-color);
+    font-family: var(--regular-text-font);
+    font-size: 1.5em;
+}
+
+a{
+    color: var(--link-text-color);
+    font-family: var(--link-text-font);
+    text-decoration: var(--accent-color) underline;
+    font-size: 1.5em;
+}
+
+button{
+    margin-top: 1%;
+    margin-bottom: 1%;
+    color: var(--button-font-color);
+    font-family: var(--button-font);
+    background-color: var(--button-color);
+    font-size: 1.5em;
+    padding: 1.5em;
+    transition: ease 0.3s;
+    border-radius: 15px
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 2px 2px 300px var(--accent-color);
+}
+
+button:active {
+    transform: scale(0.9) scaleX(0.9);
+    background-color: var(--accent-color)
+}
+
+.unfinished{
+    color: yellow;
+    font-size: 4em;
+    font-family: monospace;
+    transition: ease 1s;
+}
+
+.unfinished:hover{
+    color: red;
+    font-size: 5em;
+}
+
+.note{
+    color: rgba(128, 128, 128, 0.5);
+}
